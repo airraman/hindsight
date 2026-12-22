@@ -1,0 +1,19 @@
+.callout {
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface-inset);
+  border-radius: var(--radius-sm);
+}
+
+.accent {
+  background: var(--color-surface);
+  border-left: 3px solid var(--color-accent);
+}
+
+.label {
+  margin-bottom: var(--space-1);
+}
+
+.body {
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+}

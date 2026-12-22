@@ -1,0 +1,43 @@
+.updated {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.check {
+  color: var(--color-accent);
+}
+
+.section + .section {
+  margin-top: var(--space-10);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+/* Strategic Opportunities sits on a tinted panel, as in the reference */
+.featured {
+  padding: var(--space-5) var(--space-5) var(--space-5);
+  background: var(--color-surface-sunken);
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+}
+
+.featured .grid {
+  margin-top: var(--space-5);
+}
+
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .featured {
+    padding: var(--space-3);
+  }
+}

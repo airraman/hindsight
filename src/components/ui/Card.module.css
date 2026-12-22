@@ -1,0 +1,76 @@
+.card {
+  background: var(--color-surface);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  min-width: 0;
+}
+
+.padded {
+  padding: var(--space-5) var(--space-6) var(--space-6);
+}
+
+.dark {
+  background: var(--color-surface-dark);
+  border-color: var(--color-surface-dark);
+  color: var(--color-text-inverse);
+}
+
+.muted {
+  background: var(--color-surface-sunken);
+  border-color: var(--color-border-strong);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-bottom: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.ruled {
+  border-bottom: var(--border);
+}
+
+.dark .ruled {
+  border-bottom-color: var(--color-border-dark);
+}
+
+.titleWrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.iconBox {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-dark-raised);
+  color: var(--color-accent);
+  flex: none;
+}
+
+.title {
+  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
+  letter-spacing: -0.01em;
+}
+
+.action {
+  flex: none;
+}
+
+.section + .section {
+  margin-top: var(--space-4);
+  padding-top: var(--space-4);
+  border-top: var(--border);
+}
+
+.dark .section + .section {
+  border-top-color: var(--color-border-dark);
+}

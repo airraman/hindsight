@@ -1,0 +1,237 @@
+/* ---------- Takeaways ---------- */
+.takeaways {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.takeaway {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.takeawayLabel {
+  font-family: var(--font-condensed);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--color-accent-text);
+}
+
+.takeawayDark .takeawayLabel {
+  color: var(--color-accent);
+}
+
+.takeawayText {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  line-height: var(--leading-snug);
+}
+
+.takeawayRefs {
+  display: grid;
+  gap: var(--space-1);
+  margin-top: auto;
+  font-size: var(--text-xs);
+}
+
+.takeawayRefs a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  opacity: 0.8;
+}
+
+/* ---------- Grid ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px;
+  overflow: hidden;
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-border-strong);
+}
+
+.quadrant {
+  padding: var(--space-5);
+  background: var(--color-surface);
+}
+
+.opportunities,
+.threats {
+  background: var(--color-surface-sunken);
+}
+
+.qHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-bottom: var(--space-2);
+  border-bottom: 2px solid var(--color-text);
+}
+
+.qHead h3 {
+  font-family: var(--font-condensed);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-medium);
+  text-transform: uppercase;
+}
+
+.qHead span {
+  font-size: var(--text-2xs);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--color-text-tertiary);
+}
+
+.points {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.point {
+  padding: var(--space-4) 0;
+  border-bottom: var(--border);
+  scroll-margin-top: calc(var(--topbar-height) + var(--space-4));
+}
+
+.point:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.point:target {
+  box-shadow: inset 3px 0 0 var(--color-accent);
+  padding-left: var(--space-3);
+}
+
+.pointTop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.extends {
+  font-family: var(--font-condensed);
+  font-size: var(--text-2xs);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--color-accent-text);
+}
+
+.statement {
+  margin: var(--space-2) 0 var(--space-1);
+  font-size: var(--text-md);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+}
+
+.significance {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.evidenceWrap {
+  margin-top: var(--space-2);
+  font-size: var(--text-xs);
+}
+
+.evidenceWrap summary {
+  cursor: pointer;
+  font-weight: var(--weight-medium);
+  color: var(--color-text-secondary);
+}
+
+.evidence {
+  display: grid;
+  gap: var(--space-2);
+  margin: var(--space-2) 0 0;
+  padding: 0 0 0 var(--space-3);
+  border-left: 2px solid var(--color-border-strong);
+  list-style: none;
+}
+
+.evidence li {
+  display: grid;
+}
+
+.evidenceLink {
+  font-size: var(--text-sm);
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.evidenceSource {
+  color: var(--color-text-tertiary);
+}
+
+/* ---------- Tensions ---------- */
+.tensions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.tensionTitle {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+}
+
+.tensionText {
+  margin: var(--space-2) 0 var(--space-4);
+  font-family: var(--font-serif);
+  font-size: var(--text-md);
+}
+
+.tensionPoints {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-sm);
+}
+
+.tensionPoints li {
+  display: grid;
+  padding-top: var(--space-2);
+  border-top: var(--border);
+}
+
+.tensionPoints a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.tensionQ {
+  font-family: var(--font-condensed);
+  font-size: var(--text-2xs);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--color-text-tertiary);
+}
+
+.tensionEvidence {
+  margin-top: var(--space-3);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+}
+
+.tensionEvidence a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (max-width: 960px) {
+  .takeaways,
+  .tensions,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

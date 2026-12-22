@@ -1,0 +1,31 @@
+.product {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.productIcon {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-lg);
+  background: var(--color-brand-mark);
+  color: #fff;
+}
+
+.productName {
+  font-size: 1.25rem;
+  font-weight: var(--weight-bold);
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.agency {
+  font-family: var(--font-sans);
+  font-size: 1.25rem;
+  font-weight: var(--weight-black);
+  letter-spacing: -0.06em;
+  line-height: 1;
+  color: var(--color-accent);
+}

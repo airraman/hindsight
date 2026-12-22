@@ -1,0 +1,172 @@
+/*
+ * Hindsight design tokens
+ * ------------------------------------------------------------
+ * Single source of truth for color, type, space, borders and
+ * elevation. Components consume these via CSS custom properties
+ * only — never hard-code values in component styles.
+ *
+ * Palette derives from the agency identity (Energetic Red, the
+ * neutral greys, Almost Black, Not-Quite White) plus the navy
+ * navigation surface from the Hindsight dashboard reference.
+ */
+
+:root {
+  /* ---------- Brand primitives ---------- */
+  --red-500: #ff230a;          /* Energetic Red — accents, markers, emphasis */
+  --red-600: #d91c05;          /* Red for small text on light surfaces (AA) */
+  --red-050: #ffe9e6;
+
+  --neutral-000: #ffffff;
+  --neutral-050: #f7f6f6;
+  --neutral-100: #efeeee;      /* Not-Quite White — app canvas */
+  --neutral-150: #e8e6e6;      /* Inset panels on canvas */
+  --neutral-200: #dedcdc;      /* Hairlines / borders */
+  --neutral-300: #c9c6c6;
+  --neutral-500: #717171;      /* Light Gray — tertiary text */
+  --neutral-600: #474747;      /* Medium Gray — secondary text */
+  --neutral-800: #313131;      /* Dark Gray — raised dark surfaces */
+  --neutral-900: #171515;      /* Almost Black — primary text, dark panels */
+
+  --navy-950: #0f1729;
+  --navy-900: #131c2f;         /* Sidebar */
+  --navy-800: #1b2640;         /* Sidebar raised */
+  --navy-700: #26324d;         /* Sidebar active */
+  --navy-600: #33405e;         /* Sidebar borders */
+  --navy-300: #8d99b3;         /* Sidebar muted text */
+  --navy-100: #dfe4ee;         /* Sidebar text */
+  --blue-500: #3b6ae8;         /* Product mark */
+
+  /* ---------- Semantic color ---------- */
+  --color-canvas: var(--neutral-100);
+  --color-surface: var(--neutral-000);
+  --color-surface-inset: var(--neutral-100);
+  --color-surface-sunken: var(--neutral-150);
+  --color-surface-dark: var(--neutral-900);
+  --color-surface-dark-raised: var(--neutral-800);
+
+  --color-text: var(--neutral-900);
+  --color-text-secondary: var(--neutral-600);
+  --color-text-tertiary: var(--neutral-500);
+  --color-text-inverse: var(--neutral-100);
+  --color-text-inverse-muted: #b9b5b5;
+
+  --color-border: var(--neutral-200);
+  --color-border-strong: var(--neutral-300);
+  --color-border-dark: #3d3a3a;
+
+  --color-accent: var(--red-500);
+  --color-accent-text: var(--red-600);
+  --color-accent-soft: var(--red-050);
+
+  /* Status — kept deliberately restrained: red for "new / urgent",
+     neutrals for everything else. Meaning is always carried by text,
+     never color alone. */
+  --color-status-new: var(--red-500);
+  --color-status-none: var(--neutral-500);
+  --color-status-insufficient: var(--neutral-300);
+  --color-trend-improving: #1f7a4d;
+  --color-trend-stable: var(--neutral-600);
+  --color-trend-deteriorating: var(--red-600);
+
+  /* Navigation */
+  --color-nav-bg: var(--navy-900);
+  --color-nav-raised: var(--navy-800);
+  --color-nav-active: var(--navy-700);
+  --color-nav-border: var(--navy-600);
+  --color-nav-text: var(--navy-100);
+  --color-nav-text-muted: var(--navy-300);
+  --color-brand-mark: var(--blue-500);
+
+  --color-focus: var(--blue-500);
+
+  /* Charts — emphasis + diverging (pair validated with dataviz validator, light surface) */
+  --chart-emphasis: var(--neutral-900);
+  --chart-context: #b3afaf;
+  --chart-negative: #d91c05;
+  --chart-positive: #2b5fd9;
+  --chart-grid: var(--neutral-150);
+  --chart-track: var(--neutral-150);
+
+  /* ---------- Typography ---------- */
+  --font-sans: "Libre Franklin", "Franklin Gothic", "ITC Franklin Gothic", "Helvetica Neue", Arial, sans-serif;
+  --font-condensed: "Oswald", "Franklin Gothic Condensed", "Arial Narrow", sans-serif;
+  --font-serif: "EB Garamond", "Garamond", "Iowan Old Style", Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --text-2xs: 0.6875rem;  /* 11px — eyebrows, labels */
+  --text-xs: 0.75rem;     /* 12px — sources, meta */
+  --text-sm: 0.8125rem;   /* 13px — dense body */
+  --text-md: 0.875rem;    /* 14px — body */
+  --text-lg: 1rem;        /* 16px — item headlines */
+  --text-xl: 1.125rem;    /* 18px — card titles */
+  --text-2xl: 1.375rem;   /* 22px — lead / brief headline */
+  --text-3xl: 1.75rem;    /* 28px — section titles, metrics */
+  --text-4xl: 2.5rem;     /* 40px — page title */
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-black: 800;
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.3;
+  --leading-normal: 1.5;
+
+  --tracking-tight: -0.02em;
+  --tracking-label: 0.06em;
+  --tracking-caps: 0.1em;
+
+  /* ---------- Space (4px base) ---------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* ---------- Borders, radii, elevation ---------- */
+  --border-width: 1px;
+  --border: var(--border-width) solid var(--color-border);
+  --radius-sm: 2px;      /* Cards, panels, tags — near-square, editorial */
+  --radius-md: 4px;      /* Inputs, buttons */
+  --radius-lg: 8px;      /* Navigation controls only */
+
+  --shadow-none: none;
+  --shadow-sm: 0 1px 2px rgba(23, 21, 21, 0.04);
+  --shadow-popover: 0 8px 24px rgba(15, 23, 41, 0.16), 0 1px 3px rgba(15, 23, 41, 0.08);
+
+  /* ---------- Layout ---------- */
+  --sidebar-width: 248px;
+  --topbar-height: 56px;
+  --content-max: 1240px;
+  --content-pad: var(--space-10);
+
+  /* ---------- Motion ---------- */
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+
+  /* ---------- Layers ---------- */
+  --z-topbar: 20;
+  --z-sidebar: 30;
+  --z-popover: 40;
+  --z-overlay: 25;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --content-pad: var(--space-6);
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --content-pad: var(--space-4);
+    --text-4xl: 2rem;
+  }
+}

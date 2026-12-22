@@ -1,0 +1,74 @@
+.brief {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
+  gap: var(--space-6) var(--space-10);
+  align-items: start;
+  margin-bottom: var(--space-10);
+}
+
+.main {
+  min-width: 0;
+}
+
+.headline {
+  position: relative;
+  margin: var(--space-3) 0 var(--space-4);
+  padding-bottom: var(--space-2);
+  font-family: var(--font-serif);
+  font-size: 1.875rem;
+  font-style: italic;
+  font-weight: var(--weight-regular);
+  letter-spacing: -0.005em;
+  line-height: var(--leading-tight);
+}
+
+/* Short Energetic Red underline — the identity's emphasis device */
+.headline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 40px;
+  height: 2px;
+  background: var(--color-accent);
+}
+
+.summary {
+  max-width: 68ch;
+  font-size: var(--text-md);
+  color: var(--color-text-secondary);
+}
+
+.absentTitle {
+  margin: var(--space-3) 0 var(--space-2);
+  font-family: var(--font-serif);
+  font-size: var(--text-2xl);
+  font-style: italic;
+}
+
+.changes li {
+  font-size: var(--text-sm);
+}
+
+.changeKind {
+  font-weight: var(--weight-medium);
+}
+
+@media (max-width: 860px) {
+  .brief {
+    grid-template-columns: 1fr;
+  }
+
+  .headline {
+    font-size: var(--text-2xl);
+  }
+}
+
+.basis {
+  margin-top: var(--space-4);
+  font-family: var(--font-condensed);
+  font-size: var(--text-2xs);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--color-accent-text);
+}

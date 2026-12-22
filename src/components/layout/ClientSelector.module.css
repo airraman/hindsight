@@ -1,0 +1,58 @@
+.trigger {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-3);
+  border-radius: var(--radius-lg);
+  background: var(--color-nav-raised);
+  border: var(--border-width) solid var(--color-nav-border);
+  text-align: left;
+  transition: border-color var(--duration-fast) var(--ease);
+}
+
+.trigger:hover {
+  border-color: var(--color-nav-text-muted);
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border-radius: var(--radius-md);
+  background: var(--color-nav-text);
+  color: var(--navy-900);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+
+.caption {
+  font-size: var(--text-2xs);
+  color: var(--color-nav-text-muted);
+}
+
+.name {
+  font-size: var(--text-md);
+  font-weight: var(--weight-semibold);
+  color: #fff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chevron {
+  flex: none;
+  color: var(--color-nav-text-muted);
+  transition: transform var(--duration-fast) var(--ease);
+}
+
+.open {
+  transform: rotate(180deg);
+}

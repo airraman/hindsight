@@ -1,0 +1,105 @@
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-2);
+  margin: 0 0 var(--space-6);
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  min-width: 0;
+  border-top: 3px solid var(--color-border);
+}
+
+.complete {
+  border-top-color: var(--color-text);
+}
+
+.current {
+  border-top-color: var(--color-accent);
+}
+
+.button {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  width: 100%;
+  padding: var(--space-3) 0 0;
+  text-align: left;
+}
+
+.button:disabled {
+  cursor: default;
+}
+
+.button:not(:disabled):hover .label {
+  text-decoration: underline;
+}
+
+.marker {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: var(--border-width) solid var(--color-border-strong);
+  font-size: var(--text-2xs);
+  font-weight: var(--weight-bold);
+  color: var(--color-text-secondary);
+  background: var(--color-surface);
+}
+
+.complete .marker {
+  background: var(--color-text);
+  border-color: var(--color-text);
+  color: var(--color-text-inverse);
+}
+
+.current .marker {
+  border-color: var(--color-text);
+  color: var(--color-text);
+}
+
+.text {
+  display: grid;
+  min-width: 0;
+}
+
+.number {
+  font-family: var(--font-condensed);
+  font-size: var(--text-2xs);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--color-text-tertiary);
+}
+
+.label {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+}
+
+.upcoming .label {
+  color: var(--color-text-tertiary);
+}
+
+@media (max-width: 640px) {
+  .text {
+    display: none;
+  }
+
+  .current .text {
+    display: grid;
+  }
+
+  .steps {
+    grid-template-columns: auto auto auto auto;
+    justify-content: start;
+  }
+
+  .step {
+    min-width: 34px;
+  }
+}

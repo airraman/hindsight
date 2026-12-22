@@ -1,0 +1,50 @@
+.trigger {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-2);
+  border-radius: var(--radius-lg);
+  text-align: left;
+}
+
+.trigger:hover {
+  background: var(--color-nav-raised);
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--color-nav-active);
+  border: var(--border-width) solid var(--color-nav-border);
+  font-size: var(--text-2xs);
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.04em;
+  color: var(--color-nav-text);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.name {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  color: var(--color-nav-text);
+}
+
+.role {
+  font-size: var(--text-2xs);
+  color: var(--color-nav-text-muted);
+}
+
+.chevron {
+  color: var(--color-nav-text-muted);
+}

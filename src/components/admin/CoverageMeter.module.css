@@ -1,0 +1,27 @@
+.wrap {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.meter {
+  display: flex;
+  gap: 2px;
+}
+
+.seg {
+  width: 14px;
+  height: 8px;
+  border-radius: 1px;
+  background: var(--chart-track);
+}
+
+.on {
+  background: var(--chart-emphasis);
+}
+
+.text,
+.none {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}

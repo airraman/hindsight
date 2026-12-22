@@ -1,0 +1,13 @@
+.line {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+  line-height: var(--leading-snug);
+}
+
+.inverse {
+  color: var(--color-text-inverse-muted);
+}
+
+.sep {
+  margin: 0 0.35em;
+}

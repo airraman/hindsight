@@ -1,0 +1,12 @@
+.card {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-top: var(--space-5);
+  border-top: var(--border);
+}

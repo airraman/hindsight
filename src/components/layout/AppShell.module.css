@@ -1,0 +1,31 @@
+.shell {
+  min-height: 100vh;
+}
+
+.main {
+  margin-left: var(--sidebar-width);
+  min-width: 0;
+}
+
+.content {
+  max-width: calc(var(--content-max) + var(--content-pad) * 2);
+  padding: var(--space-8) var(--content-pad) var(--space-12);
+}
+
+.overlay {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .main {
+    margin-left: 0;
+  }
+
+  .overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: var(--z-overlay);
+    background: rgba(15, 23, 41, 0.45);
+  }
+}
